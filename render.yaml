@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: meridian-course-management
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSCODE
+        sync: false
+      - key: APP_URL
+        sync: false

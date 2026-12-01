@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Course & Student Management",
+  "description": "Course management and JWT-protected admin student records portal with Express, MongoDB/Mongoose, and React.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
